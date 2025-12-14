@@ -1,0 +1,7 @@
+{
+  "name": "EcoSort - Smart Trash Classifier",
+  "description": "AI-powered waste classification system using computer vision to identify and categorize trash for recycling.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
